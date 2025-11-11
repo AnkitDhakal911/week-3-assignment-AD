@@ -1,39 +1,57 @@
-﻿using System;
+﻿using System.ComponentModel;
 
-public class Operators
+public  class Program
 {
-    public static void Main(string[] args)
-    {
-        Operators op = new Operators();
-        Console.WriteLine(op.add(7, 8));
-        Console.WriteLine(op.subtract(7, 8));
-        Console.WriteLine(op.multiply(7, 8));
-        Console.WriteLine(op.divide(4, 2));
-        Console.WriteLine(op.oddOrEven(9));
-    }
+    int addedValue;
+    int subtractedValue;
+    int multipliedValue;
+    int dividedValue;
+    bool isEven;
 
-    public int add(int a, int b)
-    {
-        return a + b;
-    }
 
+    public  static void Main(String[] args)
+    {
+        Program program = new Program();
+        program.add(20,30);
+        program.subtract(20,10);
+        program.multiply(5,4);
+        program.divide(20,5);
+        program.OddEvenFinder(10);
+
+        Console.WriteLine(program.addedValue);
+        Console.WriteLine(program.subtractedValue);
+        Console.WriteLine(program.multipliedValue);
+        Console.WriteLine(program.dividedValue);
+        Console.WriteLine(program.isEven);
+    }
+    public  int add(int a, int b)
+    {
+        addedValue =  a + b;
+        return addedValue;
+    }
     public int subtract(int a, int b)
     {
-        return a - b;
+        subtractedValue = a - b;
+        return subtractedValue;
     }
-
     public int multiply(int a, int b)
     {
-        return a * b;
-    }
+        multipliedValue = a * b;
 
+        return multipliedValue;
+    }
     public int divide(int a, int b)
     {
-        return a / b;
+        dividedValue = a / b;
+        return dividedValue;
     }
 
-    public string oddOrEven(int num)
+    public bool OddEvenFinder(int a)
     {
-        return (num % 2 == 0) ? "Even" : "Odd";
+       
+         isEven = a % 2 == 0 ? true: false;
+        return isEven;
     }
+
+   
 }
